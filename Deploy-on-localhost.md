@@ -6,7 +6,7 @@ cd WRIO-dev
 npm i
 npm start
 ```
-http://localhost:3000/
+[http://localhost:3000/](http://localhost:3000/)
 
 ## JSX widget testing
 
