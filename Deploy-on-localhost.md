@@ -10,6 +10,7 @@
 ## JSX widget testing
 
 (Applies to Titter and Login applications)
+
 To test jsx widget right in your nodejs app, start application from command line with switch 
 
 > node server.js --testjsx=true
