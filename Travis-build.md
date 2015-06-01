@@ -13,10 +13,10 @@ npm start
 Будет выполнена сборка файла(бандла): WRIO.js
 Достаточно подключить только WRIO.js в html страницу.
 При сборке бандла используются следующии трансформации:
-browserify-shim
-envify --NODE_ENV production
-reactify
-uglifyify
+* browserify-shim
+* envify --NODE_ENV production
+* reactify
+* uglifyify
 
 После сборки бандла запускается удаленние не нужных модулей
 ```
