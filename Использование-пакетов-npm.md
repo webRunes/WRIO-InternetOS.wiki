@@ -11,3 +11,4 @@
 Особые моменты:
 * Пакет titter-wrio-app имеет в зависимостях canvas. Для canvas при сборке на Travis-CI нужно
 предустановить sudo apt-get install libgif-dev что делается Travis-ом. При использовании titter-wrio-app через package.json пакет canvas не нужен, поэтому он добавлен в devDependencies.
+* нужно следить за инкриментов version в package.json иначе npm install будет брать пакеты из cache и не подгружать изменения из репозиториев.
