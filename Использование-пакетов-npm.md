@@ -4,7 +4,7 @@
 * https://github.com/webRunes/Login-WRIO-App.git
 
 Примеры использования:
-* npm install webRunes/Titter-WRIO-App
+* ```npm install webRunes/Titter-WRIO-App```
 * добавить в package.json в секции devDependencies or dependencies
   ```"titter-wrio-app": "git+https://git@github.com/webRunes/Titter-WRIO-App.git",``` 
 
