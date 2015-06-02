@@ -1,7 +1,7 @@
 Every time you do a pull request add an URL in description to link it with issue. The same for issue: add a pull request link asap you have created it, in comments.
 
 # Node.js
-* Following http s://github.com/felixge/node-style-guide is required
+* https://github.com/felixge/node-style-guide following is required
 * http://blog.risingstack.com/node-js-best-practices/ Node.js Best Practices
 * http://pavels.in.ua/javascript-debugging-console/ debugging (RU)
 * https://github.com/sindresorhus/awesome-nodejs
