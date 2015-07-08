@@ -18,7 +18,7 @@ npm install
 npm run dockerbuild && npm run dockerrun
 ```
 
-You can run development server on your machine using boot2docker on Windwos and MacOS. Services will be available at test domain wrioos.local,
+You can run development server on your machine using boot2docker on Windows and Mac OS X. Services will be available at test domain http://wrioos.local,
 to setup this domain you need to add record to your /etc/host file.
 
 First get ip of boot2docker instance
