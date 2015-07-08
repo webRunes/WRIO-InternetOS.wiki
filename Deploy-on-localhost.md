@@ -1,8 +1,8 @@
 # To get the project frontend up and running on localhost, do :
 
 ```
-git clone --recursive https://github.com/WRIO-local-dev/WRIO-dev.git
-cd WRIO-dev
+git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
+cd WRIO-local-dev
 npm i
 npm start
 ```
@@ -12,7 +12,8 @@ npm start
 Install [boot2docker](http://boot2docker.io/) if you are running Windows or Mac OS X, or docker if you are running Linux.
 
 ```
-git clone --recursive https://github.com/WRIO-local-dev/WRIO-dev.git
+git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
+cd WRIO-local-dev
 npm install
 npm run dockerbuild && npm run dockerrun
 ```
