@@ -11,6 +11,12 @@ npm start
 # To run complete project backend+frontend on your computer inside a Docker container:
 Install [boot2docker](http://boot2docker.io/) if you are running Windows or Mac OS X, or docker if you are running Linux.
 
+```
+git clone --recursive https://github.com/WRIO-local-dev/WRIO-dev.git
+npm install
+npm run dockerbuild && npm run dockerrun
+```
+
 You can run development server on your machine using boot2docker on Windwos and MacOS. Services will be available at test domain wrioos.local,
 to setup this domain you need to add record to your /etc/host file.
 
