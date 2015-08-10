@@ -52,33 +52,33 @@ Chess-WRIO-Game
 
 # Первый запуск среды разработки
 
-1. Запустите виртуальную машину docker при помощи команды
+1 Запустите виртуальную машину docker при помощи команды
 ```
 boot2docker up
 ```
 
-2. Войдите в коммандную строку виртуальной машины boot2docker при помощи комманды
+2 Войдите в коммандную строку виртуальной машины boot2docker при помощи комманды
 ```
 boot2docker ssh
 ```
-3. Установите docker-compose(потребуется при каждой перезагрузке boot2docker)
+3 Установите docker-compose(потребуется при каждой перезагрузке boot2docker)
 ```
 tce-load -wi python && curl https://bootstrap.pypa.io/get-pip.py | sudo python - && sudo pip install -U docker-compose
 ```
 
-4. Зайдите в папку WRIO-local-dev
+4 Зайдите в папку WRIO-local-dev
 
 ```
 cd /c/Users/имя_пользователя/WRIO-local-dev/
 ```
 
-5. Запустите сборку образа
+5 Запустите сборку образа
 
 ```
 docker-compose build
 ```
 
-6. После успешной сборки запустите образы коммандой
+6 После успешной сборки запустите образы коммандой
 ```
 docker-compose up
 ```
