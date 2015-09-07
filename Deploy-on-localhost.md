@@ -4,6 +4,9 @@
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
 npm i
+cd WRIO-internetOS
+npm i
+cd ..
 npm start
 ```
 [http://localhost:3000/](http://localhost:3000/)
