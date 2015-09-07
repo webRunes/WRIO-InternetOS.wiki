@@ -4,12 +4,19 @@
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
 npm i
-cd WRIO-internetOS
-npm i
-cd ..
-npm start
 ```
 [http://localhost:3000/](http://localhost:3000/)
+
+# После этого надо проверить все папки с которыми будете работать, если папка пустая, сделать клон с гита
+Затем в каждой папке с которой хотите работать выполнить команду 
+```
+npm i 
+```
+После этого из локальной папки стартовать
+```
+npm start
+```
+
 
 # To run complete project backend+frontend on your computer inside a Docker container:
 Install [boot2docker](http://boot2docker.io/) if you are running Windows or Mac OS X, or docker if you are running Linux.
