@@ -3,19 +3,18 @@
 ```
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
-npm i
 ```
 [http://localhost:3000/](http://localhost:3000/)
 
-После этого надо проверить все папки с которыми будете работать, если папка пуста, выполнить git clone.
-А также в каждой папке выполнить
+Все папки с которыми вы будете работать нужно удалить,
+сделать fork нужной папки и git clone форка в директорию WRIO-local-dev.
+Затем в каждой из этих папок выполнить 
 ```
 npm i 
 ```
-Предварительно удалив директорию node_module
-
-После этого из локальной папки стартовать
+После этого из WRIO-local-dev:
 ```
+npm i
 npm start
 ```
 
