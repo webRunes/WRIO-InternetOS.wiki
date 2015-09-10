@@ -4,8 +4,6 @@
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
 ```
-[http://localhost:3000/](http://localhost:3000/)
-
 Все папки с которыми вы будете работать нужно удалить,
 сделать fork нужной папки и git clone форка в директорию WRIO-local-dev.
 Затем в каждой из этих папок выполнить 
@@ -17,6 +15,9 @@ npm i
 npm i
 npm start
 ```
+
+[http://localhost:3000/](http://localhost:3000/)
+
 
 
 # To run complete project backend+frontend on your computer inside a Docker container:
