@@ -11,6 +11,7 @@ In this case, deploy means that repository will be copied to Amazon S3 bucket on
 We are using below buckets for our environmetns:
 
 > wrioos.com == production environment
+
 > dev.wrioos.com == development environment
 
 ## Directory Naming Convention
