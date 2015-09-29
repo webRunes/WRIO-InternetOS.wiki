@@ -31,3 +31,4 @@ Every time you do a pull request add an URL in description to link it with issue
 # Javascript
 * https://mathiasbynens.be/notes/javascript-benchmarking
 * http://ilikekillnerds.com/2015/03/things-every-javascript-developer-should-know/
+* https://raygun.io/blog/2015/06/useful-javascript-debugging-tips-you-didnt-know/
