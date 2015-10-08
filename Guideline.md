@@ -11,7 +11,7 @@ Every time you do a pull request add an URL in description to link it with issue
 * http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6633
 
 # React and Flux
-* https://ru.hexlet.io/courses/reactjs?utm_medium=blog&utm_source=habr&utm_campaign=flux_cartoon [Ru]
+* https://ru.hexlet.io/courses/reactjs [Ru]
 * https://facebook.github.io/react/docs/getting-started.html
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
 * https://github.com/enaqx/awesome-react
