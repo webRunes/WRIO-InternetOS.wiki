@@ -1,6 +1,7 @@
 Every time you do a pull request add an URL in description to link it with issue. The same for issue: add a pull request link asap you have created it, in comments.
 
 # Chrome DevTools
+* https://umaar.com/dev-tips/
 * http://habrahabr.ru/post/268519/ (RU)
 
 # Node.js
