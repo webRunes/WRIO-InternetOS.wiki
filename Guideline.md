@@ -13,6 +13,7 @@ Every time you do a pull request add an URL in description to link it with issue
 * http://www.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascript/ Writing Fast, Memory-Efficient JavaScript
 * http://davidwalsh.name/fix-javascript-errors
 * http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6633
+* https://blog.risingstack.com/node-js-security-checklist/
 
 # React and Flux
 * https://ru.hexlet.io/courses/reactjs [Ru]
