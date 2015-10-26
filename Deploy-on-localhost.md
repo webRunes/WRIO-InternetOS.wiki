@@ -4,7 +4,7 @@
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
 ```
-You have to delete all dirs and fork them, git clone in WRIO-local-dev.
+You have to delete all dirs and fork them again, git clone in WRIO-local-dev.
 
 Then you have to run in all dirs next code: 
 ```
