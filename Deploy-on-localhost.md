@@ -4,9 +4,9 @@
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
 ```
-Все папки с которыми вы будете работать нужно удалить,
-сделать fork нужной папки и git clone форка в директорию WRIO-local-dev.
-Затем в каждой из этих папок выполнить 
+You have to delete all dirs and fork them, git clone in WRIO-local-dev.
+
+Then you have to run in all dirs next code: 
 ```
 npm i 
 ```
