@@ -33,6 +33,7 @@ Every time you do a commit add an URL in description to link it with issue. The 
 * http://www.sitepoint.com/demystifying-react-components-state/
 * http://blog.risingstack.com/the-react-js-way-flux-architecture-with-immutable-js/
 * http://www.sitepoint.com/immutability-react/
+* http://jamesknelson.com/why-you-shouldnt-style-with-javascript/
 
 # Javascript
 * https://mathiasbynens.be/notes/javascript-benchmarking
