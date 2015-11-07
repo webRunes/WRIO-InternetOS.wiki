@@ -8,11 +8,19 @@ In order to start docker a 64-bit OS is required, and the central processor must
 
 # Development Framework Setup
 
-Let’s assume that development is takes place in Windows environment with the help of boot2docker. Setup for MacOS and linux will have no significant differences. Development framework setup instructions:
+Let’s assume that development is takes place in Windows environment with the help of docker toolbox. Setup for MacOS and linux will have no significant differences. 
+
+Install docker toolbox. Then you need to create docker virtual machine using "Docker Quick Start Terminal" icon in windows. Once docker machine created you can begin envieroment setup.
+
+NOTE: make sure your username under windows have no unicode characters, also if docker machine not created, open VirtualBox delete existing machine, then run "Docker Quick Start Terminal" again with Admin rights.
+
+Development framework setup instructions:
 Clone WRIO-local-dev repository into the working directory of your user (to ensure boot2docker access to files)
 ```
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 ```
+The remaining submodules with WRIO application will be cloned as well. Later you’ll be able to change git remote in these repositories to your forks of WRIO applications to introduce changes into the code.
+
 Then update each submodule with
 
 ```
@@ -20,10 +28,6 @@ git pull origin master
 ```
 
 to enusre you're using latest version.
-
-The remaining submodules with WRIO application will be cloned as well. Later you’ll be able to change git remote in these repositories to your forks of WRIO applications to introduce changes into the code.
-
-You can create docker virtual machine using Docker Quick Start Terminal icon in windows.
 
 Run the virtual docker machine using the command
 ```
