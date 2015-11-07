@@ -1,5 +1,5 @@
 # Introduction to Docker Development Framework 
-[Docker](https://www.docker.com/) Docker offers the possibility to create an identical development framework for all developers. [Docker Toolbox]https://www.docker.com/docker-toolbox) suite is used to launch docker in Windows and MacOS X environments.
+[Docker](https://www.docker.com/) Docker offers the possibility to create an identical development framework for all developers. [Docker Toolbox](https://www.docker.com/docker-toolbox) suite is used to launch docker in Windows and MacOS X environments.
 
 
 Each WRIO application that has a backend is started in a separate Docker container, and has its own Dockerfile. [Docker Compose](https://docs.docker.com/compose/) is used to ensure coordination, launch and compilation of docker containers; its configuration file is docker-compose.yml.
