@@ -1,7 +1,6 @@
 # Introduction to Docker Development Framework 
-[Docker](https://www.docker.com/) Docker offers the possibility to create an identical development framework for all developers. [boot2docker](http://boot2docker.io/) suite is used to launch docker in Windows and MacOS X environments.
+[Docker](https://www.docker.com/) Docker offers the possibility to create an identical development framework for all developers. [Docker Toolbox]https://www.docker.com/docker-toolbox) suite is used to launch docker in Windows and MacOS X environments.
 
-So far, a separate boot2docker application becomes out-of-date, and it shall be invoked through the docker-machine included into the [Docker toolbox](https://www.docker.com/toolbox). Moreover, in MacOS the docker-toolbox includes docker-compose, i.e. there is no need to install it through boot2docker.
 
 Each WRIO application that has a backend is started in a separate Docker container, and has its own Dockerfile. [Docker Compose](https://docs.docker.com/compose/) is used to ensure coordination, launch and compilation of docker containers; its configuration file is docker-compose.yml.
 
@@ -14,16 +13,21 @@ Clone WRIO-local-dev repository into the working directory of your user (to ensu
 ```
 git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 ```
+Then update each submodule with
+
+```
+git pull origin master
+```
+
+to enusre you're using latest version.
+
 The remaining submodules with WRIO application will be cloned as well. Later you’ll be able to change git remote in these repositories to your forks of WRIO applications to introduce changes into the code.
+
+You can create docker virtual machine using Docker Quick Start Terminal icon in windows.
 
 Run the virtual docker machine using the command
 ```
-boot2docker up
-```
-
-To find out the IP address of your virtual machine use the following command:
-```
-boot2docker ip
+docker-machine start default
 ```
 Next we'll create DNS entries on our local machine. For example,  boot2docker ip shall be 192.168.59.103. Save this IP in the hosts file (C:\Windows\System32\drivers\etc\hosts):
 ```
@@ -47,34 +51,13 @@ Storage-WRIO-App
 Chess-WRIO-Game
 ```
 
-# Development Framework Initial Start-up
-
-1 Run the virtual docker machine using command 
-```
-boot2docker up
-```
-
-2 Switch to the command string of boot2docker virtual machine using command 
-```
-boot2docker ssh
-```
-3 Install docker-compose (required by each boot2docker reboot)
-```
-tce-load -wi python && curl https://bootstrap.pypa.io/get-pip.py | sudo python - && sudo pip install -U docker-compose
-```
-
-4 Enter WRIO-local-dev folder
-```
-cd /c/Users/имя_пользователя/WRIO-local-dev/
-```
-
-5 Run the image build
+To build docker images use
 ```
 docker-compose build
 ```
 The first image build may take some time depending on the Internet connection speed and your computer. Afterwards, only amended files will be re-built. If package.json files of WRIO application are changed, it will be required to run the build anew to install changed packages.
 
-6 After the build is successfully completed, run the image using command
+After the build is successfully completed, run the image using command
 ```
 docker-compose up
 ```
