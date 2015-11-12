@@ -14,6 +14,7 @@ Every time you do a commit add an URL in description to link it with issue. The 
 * http://davidwalsh.name/fix-javascript-errors
 * http://swizec.com/blog/javascript-debugging-slightly-beyond-console-log/swizec/6633
 * https://blog.risingstack.com/node-js-security-checklist/
+* http://www.sitepoint.com/a-beginner-splurge-in-node-js/
 
 # React and Flux
 * https://ru.hexlet.io/courses/reactjs [Ru]
@@ -34,6 +35,7 @@ Every time you do a commit add an URL in description to link it with issue. The 
 * http://blog.risingstack.com/the-react-js-way-flux-architecture-with-immutable-js/
 * http://www.sitepoint.com/immutability-react/
 * http://jamesknelson.com/why-you-shouldnt-style-with-javascript/
+* http://natpryce.com/articles/000814.html
 
 # Javascript
 * https://mathiasbynens.be/notes/javascript-benchmarking
