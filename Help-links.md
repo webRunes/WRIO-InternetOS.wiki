@@ -1,5 +1,7 @@
 Every time you do a commit add an URL in description to link it with issue. The same for pull request: add issue links in comments.
 
+http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
+
 # Chrome DevTools
 * https://umaar.com/dev-tips/
 * http://habrahabr.ru/post/268519/ (RU)
