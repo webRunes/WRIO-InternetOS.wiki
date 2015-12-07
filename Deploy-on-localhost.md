@@ -8,12 +8,12 @@ You have to delete all catalogs and fork them again, git clone in WRIO-local-dev
 
 Then you have to run in all catalogs next code: 
 ```
+npm install -g gulp
 npm i 
 ```
 После этого из WRIO-local-dev:
 ```
-npm i
-npm start
+gulp
 ```
 
 [http://localhost:3000/](http://localhost:3000/)
