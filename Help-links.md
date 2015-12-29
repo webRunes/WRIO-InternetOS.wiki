@@ -38,6 +38,7 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * http://www.sitepoint.com/immutability-react/
 * http://jamesknelson.com/why-you-shouldnt-style-with-javascript/
 * http://natpryce.com/articles/000814.html
+* https://medium.com/front-end-developers/stop-styling-react-components-with-javascript-8b4a7ec96eea
 
 # Javascript
 * https://mathiasbynens.be/notes/javascript-benchmarking
