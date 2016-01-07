@@ -19,6 +19,7 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * http://www.sitepoint.com/a-beginner-splurge-in-node-js/
 
 # React and Flux
+* https://www.pluralsight.com/courses/react-flux-building-applications
 * https://ru.hexlet.io/courses/reactjs [Ru]
 * https://facebook.github.io/react/docs/getting-started.html
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
