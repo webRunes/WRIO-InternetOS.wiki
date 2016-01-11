@@ -40,6 +40,8 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * http://jamesknelson.com/why-you-shouldnt-style-with-javascript/
 * http://natpryce.com/articles/000814.html
 * https://medium.com/front-end-developers/stop-styling-react-components-with-javascript-8b4a7ec96eea
+* http://www.overreact.io/ The React File Generator
+* https://medium.com/@roman01la/om-next-for-react-devs-application-state-53af3ec7c42a Om Next for React devs: Application state
 
 # Javascript
 * https://mathiasbynens.be/notes/javascript-benchmarking
