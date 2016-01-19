@@ -47,3 +47,7 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * https://mathiasbynens.be/notes/javascript-benchmarking
 * http://ilikekillnerds.com/2015/03/things-every-javascript-developer-should-know/
 * https://raygun.io/blog/2015/06/useful-javascript-debugging-tips-you-didnt-know/
+
+# Deploy, scaling, using NodeJS in production
+
+* https://www.youtube.com/watch?v=1b831QnPIeo
