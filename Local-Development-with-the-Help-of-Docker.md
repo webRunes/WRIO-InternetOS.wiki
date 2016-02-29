@@ -83,3 +83,6 @@ To run one application without all the other, e.g. apache
 ```
 docker-compose run --service-ports apache
 ```
+
+# Debugging javascript code
+For debugging purposes, to allow unminified script loading, execute  ```window.localStorage.setItem('debugJS',true);```  in browser console to allow unminifed code debugging for current domain
