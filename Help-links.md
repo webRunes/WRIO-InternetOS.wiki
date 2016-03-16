@@ -22,6 +22,7 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * https://www.pluralsight.com/courses/react-flux-building-applications
 * http://courses.reactjsprogram.com/courses/reactjsfundamentals
 * https://ru.hexlet.io/courses/reactjs [Ru]
+* https://habrahabr.ru/post/279249/ [Ru]
 * https://facebook.github.io/react/docs/getting-started.html
 * http://blog.risingstack.com/the-react-way-getting-started-tutorial/
 * https://github.com/enaqx/awesome-react
