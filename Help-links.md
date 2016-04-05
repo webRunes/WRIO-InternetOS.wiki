@@ -19,6 +19,7 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * http://www.sitepoint.com/a-beginner-splurge-in-node-js/
 
 # React and Flux
+* https://github.com/reactjs/react-basic
 * https://css-tricks.com/learning-react-container-components/
 * https://www.pluralsight.com/courses/react-flux-building-applications
 * http://courses.reactjsprogram.com/courses/reactjsfundamentals
@@ -46,6 +47,8 @@ http://www.sitepoint.com/20-docs-guides-front-end-developers-6/
 * https://medium.com/front-end-developers/stop-styling-react-components-with-javascript-8b4a7ec96eea
 * http://www.overreact.io/ The React File Generator
 * https://medium.com/@roman01la/om-next-for-react-devs-application-state-53af3ec7c42a Om Next for React devs: Application state
+* https://reactstrap.github.io/
+* http://mediatemple.net/blog/tips/loading-and-using-external-data-in-react/
 
 # Javascript
 * https://mathiasbynens.be/notes/javascript-benchmarking
