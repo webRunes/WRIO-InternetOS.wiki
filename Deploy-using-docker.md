@@ -10,8 +10,12 @@ clone repository create configs directory with subfolders(login-wrio-app, titter
 
 place configs in configs directory ./configs/login-wrio-app/config.json etc.
 
+```
 docker-compose build
 docker-compose up
+``
+
+
 TODO make travis hook to initiate docker-hub build
 
 TODO: investigate using https://github.com/CenturyLinkLabs/watchtower for restarting containers
