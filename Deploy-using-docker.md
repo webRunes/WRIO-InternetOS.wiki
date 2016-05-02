@@ -13,7 +13,7 @@ place configs in configs directory ./configs/login-wrio-app/config.json etc.
 ```
 docker-compose build
 docker-compose up
-``
+```
 
 
 TODO make travis hook to initiate docker-hub build
