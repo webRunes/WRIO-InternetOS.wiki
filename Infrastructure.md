@@ -32,10 +32,20 @@ WRIO-InternetOS хостится на нескольких сервисах. С�
 
 Все NodeJS приложения размещены на AWS EC2 сервере, и работают внутри Docker контейнеров. В корне каждого репозитория находится Dockerfile задающий последовательность сборки контейнера. После коммита в репозиторий происходит автоматчиский деплой контейнера через docker hub 
 
-### [chess.wrioos.com](chess.wrioos.com) - [https://github.com/webRunes/Chess-WRIO-Game](https://github.com/webRunes/Chess-WRIO-Game)  
-### [core.wrioos.com](core.wrioos.com) - [https://github.com/webRunes/Core-WRIO-App](https://github.com/webRunes/Core-WRIO-App)  
-### [login.wrioos.com](login.wrioos.com) - [https://github.com/webRunes/Login-WRIO-App](https://github.com/webRunes/Login-WRIO-App)
-### [storage.wrioos.com](storage.wrioos.com) - [https://github.com/webRunes/Storage-WRIO-App](https://github.com/webRunes/Storage-WRIO-App)
-### [titter.wrioos.com](titter.wrioos.com) - [https://github.com/webRunes/Titter-WRIO-App](https://github.com/webRunes/Login-WRIO-App)
-### [webgold.wrioos.com](webgold.wrioos.com) - [https://github.com/webRunes/webGold-WRIO-App](https://github.com/webRunes/webGold-WRIO-App)
+### [chess.wrioos.com](chess.wrioos.com) 
+[https://github.com/webRunes/Chess-WRIO-Game](https://github.com/webRunes/Chess-WRIO-Game)  
 
+### [core.wrioos.com](core.wrioos.com) 
+[https://github.com/webRunes/Core-WRIO-App](https://github.com/webRunes/Core-WRIO-App)  
+
+### [login.wrioos.com](login.wrioos.com)
+[https://github.com/webRunes/Login-WRIO-App](https://github.com/webRunes/Login-WRIO-App)
+
+### [storage.wrioos.com](storage.wrioos.com)
+[https://github.com/webRunes/Storage-WRIO-App](https://github.com/webRunes/Storage-WRIO-App)
+
+### [titter.wrioos.com](titter.wrioos.com) 
+[https://github.com/webRunes/Titter-WRIO-App](https://github.com/webRunes/Login-WRIO-App)
+
+### [webgold.wrioos.com](webgold.wrioos.com) 
+[https://github.com/webRunes/webGold-WRIO-App](https://github.com/webRunes/webGold-WRIO-App)
