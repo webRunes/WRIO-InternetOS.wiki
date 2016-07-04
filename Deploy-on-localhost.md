@@ -9,12 +9,16 @@ You have to delete all catalogs and fork them again, git clone in WRIO-local-dev
 Then you have to run in all catalogs next code: 
 ```
 npm install -g gulp
+npm install -g webpack webpack-dev-server
 npm i 
 ```
 После этого из WRIO-local-dev:
 ```
-gulp
+cd WRIO-InternetOS
+webpack-dev-server
 ```
+
+Эта команда запустит сервер разработки webpack, который хостит статические файлы а также динамически компилирует приложение при внесении изменений.
 
 [http://localhost:3000/](http://localhost:3000/)
 
