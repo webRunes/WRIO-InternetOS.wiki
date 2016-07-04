@@ -1,3 +1,5 @@
+# WARING: (deprecated) 
+
 start.js auto restart:
 ```
 cd WRIO-InternetOS
