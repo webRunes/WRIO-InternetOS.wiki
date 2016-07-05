@@ -10,13 +10,15 @@ Then you have to run in all catalogs next code:
 ```
 npm install -g gulp
 npm install -g webpack webpack-dev-server
-npm i 
 ```
 После этого из WRIO-local-dev:
 ```
 cd WRIO-InternetOS
+npm install 
 webpack-dev-server
 ```
+
+Next time you can start development just by starting ```webpack-dev-server```
 
 Эта команда запустит сервер разработки webpack, который хостит статические файлы а также динамически компилирует приложение при внесении изменений. Webpack позволяет ускорить разработку за счет более быстрой перекомпиляции только изменившихся файлов проекта и автоматической перезагрузки страницы после перекомпиляции.
 
