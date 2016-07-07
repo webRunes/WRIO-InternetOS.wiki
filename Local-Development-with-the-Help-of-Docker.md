@@ -36,6 +36,7 @@ docker-machine start default
 Next we'll create DNS entries on our local machine. For example,  boot2docker ip shall be 192.168.59.103. Save this IP in the hosts file (C:\Windows\System32\drivers\etc\hosts):
 ```
 192.168.59.103 wrioos.local
+192.168.59.103 core.wrioos.local
 192.168.59.103 dev.wrioos.local
 192.168.59.103 webgold.wrioos.local
 192.168.59.103 titter.wrioos.local
