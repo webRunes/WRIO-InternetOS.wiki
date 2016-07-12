@@ -29,7 +29,7 @@ git pull origin master
 
 to enusre you're using latest version.
 
-Run the virtual docker machine using the command
+Run the virtual docker machine using the command (you don't need docker-machine if running docker on bare linux)
 ```
 docker-machine start default
 ```
