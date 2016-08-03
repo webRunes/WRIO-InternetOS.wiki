@@ -20,7 +20,7 @@ webpack-dev-server
 
 Next time you can start development just by starting ```webpack-dev-server```
 
-The command will launch a webpack development server that will host static files and will dynamically compile modified applications. Webpack speeds up the development process through recompiling changed project files only, and automatic reload of the page after the recompilation.
+The command starts the webpack development server where static files are hosted, and that dynamically compiles modified applications. Webpack speeds up the development process through recompiling changed project files only, and automatic reload of the page after the recompilation.
 
 [http://localhost:3000/](http://localhost:3000/)
 
