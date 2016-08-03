@@ -1,18 +1,17 @@
-# Введение
+# Introduction
 
-WRIO-InternetOS хостится на нескольких сервисах. Статические файлы на S3, github. Приложения nodejs - на AWS EC2.
-Каждое приложение может иметь как статические файлы на S3, так и динамический NodeJS бек-энд.
+WRIO-InternetOS is hosted on several servers: static files – on S3, GitHub; NodeJS applications – on AWS EC2. Each application can have static files on S3, and a dynamic NodeJS back-end.
 ***
 
-# Статические файлы: 
+# Static Files: 
 
-## Домен [wrioos.com](wrioos.com) - хостится на S3.
+## Domain [wrioos.com](wrioos.com) hosted on S3.
 
-Содержимое репозиториев, указанных ниже копируются на том S3 во время деплоя при помощи Travis
+Content of repositories specified below is copied to volume S3 during the deploy using Travis
 
-### Cтруктура директорий
+### Directories Structure
 
-**wrioos.com/** - копируется содержимое [https://github.com/webRunes/WRIO-InternetOS](https://github.com/webRunes/WRIO-InternetOS)  
+**wrioos.com/** - the content is copied from [https://github.com/webRunes/WRIO-InternetOS](https://github.com/webRunes/WRIO-InternetOS)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Chess-WRIO-Game/** [https://github.com/webRunes/Chess-WRIO-Game](https://github.com/webRunes/Chess-WRIO-Game)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Core-WRIO-App/** [https://github.com/webRunes/Core-WRIO-App](https://github.com/webRunes/Core-WRIO-App)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Default-WRIO-Theme/**  [https://github.com/webRunes/Default-WRIO-Theme](https://github.com/webRunes/Default-WRIO-Theme)  
@@ -23,15 +22,15 @@ WRIO-InternetOS хостится на нескольких сервисах. С�
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Plus-WRIO-App** [https://github.com/webRunes/Plus-WRIO-App](https://github.com/webRunes/Plus-WRIO-App)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/webGold-WRIO-App/** [https://github.com/webRunes/webGold-WRIO-App](https://github.com/webRunes/webGold-WRIO-App)  
 
-## [default.wrioos.com](default.wrioos.com) - css тема по умолчанию
-Статические файлы хостятся из [https://github.com/webRunes/Default-WRIO-Theme](https://github.com/webRunes/Default-WRIO-Theme) 
+## [default.wrioos.com](default.wrioos.com) - default css theme
+Static files are hosted at [https://github.com/webRunes/Default-WRIO-Theme](https://github.com/webRunes/Default-WRIO-Theme)
 
-## Хаб  [webrunes.com](webrunes.com)
-Статические файлы размещены на gh-pages [https://github.com/webRunes/webrunes.com-WRIO-Hub](https://github.com/webRunes/webrunes.com-WRIO-Hub)
+## [webrunes.com](webrunes.com) hub
+Static files are located at gh-pages [https://github.com/webRunes/webrunes.com-WRIO-Hub](https://github.com/webRunes/webrunes.com-WRIO-Hub)
 
-# NodeJS приложения
+# NodeJS Applications
 
-Все NodeJS приложения размещены на AWS EC2 сервере, и работают внутри Docker контейнеров. В корне каждого репозитория находится Dockerfile задающий последовательность сборки контейнера. После коммита в репозиторий происходит автоматчиский деплой контейнера через docker hub 
+All NodeJS applications are hosted on AWS EC2 server and run within Docker containers. There is a Dockerfile in each repository root that sets the sequence of container building. After a commit to the repository the container is automatically deployed through docker hub
 
 ### [chess.wrioos.com](chess.wrioos.com) 
 [https://github.com/webRunes/Chess-WRIO-Game](https://github.com/webRunes/Chess-WRIO-Game)  
