@@ -32,14 +32,11 @@ Static files are located at gh-pages [https://github.com/webRunes/webrunes.com-W
 
 All NodeJS applications are hosted on AWS EC2 server and run within Docker containers. There is a Dockerfile in each repository root that sets the sequence of container building. After a commit to the repository the container is automatically deployed through docker hub
 
-### [chess.wrioos.com](chess.wrioos.com) 
-[https://github.com/webRunes/Chess-WRIO-Game](https://github.com/webRunes/Chess-WRIO-Game)  
+### [login.wrioos.com](login.wrioos.com)
+[https://github.com/webRunes/Login-WRIO-App](https://github.com/webRunes/Login-WRIO-App)
 
 ### [core.wrioos.com](core.wrioos.com) 
 [https://github.com/webRunes/Core-WRIO-App](https://github.com/webRunes/Core-WRIO-App)  
-
-### [login.wrioos.com](login.wrioos.com)
-[https://github.com/webRunes/Login-WRIO-App](https://github.com/webRunes/Login-WRIO-App)
 
 ### [storage.wrioos.com](storage.wrioos.com)
 [https://github.com/webRunes/Storage-WRIO-App](https://github.com/webRunes/Storage-WRIO-App)
@@ -49,3 +46,6 @@ All NodeJS applications are hosted on AWS EC2 server and run within Docker conta
 
 ### [webgold.wrioos.com](webgold.wrioos.com) 
 [https://github.com/webRunes/webGold-WRIO-App](https://github.com/webRunes/webGold-WRIO-App)
+
+### [chess.wrioos.com](chess.wrioos.com) 
+[https://github.com/webRunes/Chess-WRIO-Game](https://github.com/webRunes/Chess-WRIO-Game)  
