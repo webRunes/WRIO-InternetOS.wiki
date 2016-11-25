@@ -11,7 +11,7 @@ Then you have to run in all catalogs next code:
 npm install -g gulp
 npm install -g webpack webpack-dev-server
 ```
-После этого из WRIO-local-dev:
+Then from WRIO-local-dev run:
 ```
 cd WRIO-InternetOS
 npm install 
