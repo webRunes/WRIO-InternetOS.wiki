@@ -10,7 +10,7 @@ In order to start docker a 64-bit OS is required, and the central processor must
 
 Let’s assume that development is takes place in Windows environment with the help of docker toolbox. Setup for MacOS and linux will have no significant differences. 
 
-Install docker toolbox. Then you need to create docker virtual machine using "Docker Quick Start Terminal" icon in windows. Once docker machine created you can begin envieroment setup.
+Install docker toolbox. Then you need to create docker virtual machine using "Docker Quick Start Terminal" icon in windows. Once docker machine created you can begin environment setup.
 
 NOTE: make sure your username under windows have no unicode characters, also if docker machine not created, open VirtualBox delete existing machine, then run "Docker Quick Start Terminal" again with Admin rights.
 
