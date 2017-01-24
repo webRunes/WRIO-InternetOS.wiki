@@ -66,6 +66,13 @@ After the build is successfully completed, run the image using command
 ```
 docker-compose up
 ```
+or 
+
+```
+export COMPOSE_CONVERT_WINDOWS_PATHS=0 && docker-compose up // for windows(docker-toolbox)
+```
+for windows see https://forums.docker.com/t/docker-compose-volume-mounts-dont-work-with-docker-toolbox-running-on-windows/26211/2
+
 All services specified in docker-compose.yml file will be started; log files of all services will be available from the terminal screen. Later, in order to speed-up the process, services not required at the moment may be disabled through docker-compose.yml by commenting out the corresponding strings.
 
 When starting applications through docker-compose, folders inside WRIO-local-dev are mounted in docker images, so that when js files are changed, the re-build of the project will not be required. Besides, docker images track changes in files and try to reload backend if files within the project are changed.
