@@ -33,7 +33,7 @@ Run the virtual docker machine using the command (you don't need docker-machine 
 ```
 docker-machine start default
 ```
-Next we'll create DNS entries on our local machine. Find your docker IP and use it instead of primer below. E.g,  boot2docker ip is 192.168.59.103. Save this IP in the hosts file (C:\Windows\System32\drivers\etc\hosts):
+Next we'll create DNS entries on our local machine. Find your docker IP and use it instead of primer below. E.g.  boot2docker ip: 192.168.59.103. Save this IP in the hosts file (C:\Windows\System32\drivers\etc\hosts):
 ```
 192.168.59.103 wrioos.local
 192.168.59.103 core.wrioos.local
