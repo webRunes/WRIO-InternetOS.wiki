@@ -66,10 +66,10 @@ After the build is successfully completed, run the image using command
 ```
 docker-compose up
 ```
-or 
+or for windows (docker-toolbox)
 
 ```
-export COMPOSE_CONVERT_WINDOWS_PATHS=0 && docker-compose up // for windows(docker-toolbox)
+export COMPOSE_CONVERT_WINDOWS_PATHS=0 && docker-compose up
 ```
 for windows see https://forums.docker.com/t/docker-compose-volume-mounts-dont-work-with-docker-toolbox-running-on-windows/26211/2
 
