@@ -85,7 +85,7 @@ After the build is successfully completed, run the image using command
 ```
 docker-compose up
 ```
-or for windows (docker-toolbox)
+or for windows (docker-toolbox). Make sure you're in WRIO-local-dev directory (C:\Users\Your_name\WRIO-local-dev)
 
 ```
 export COMPOSE_CONVERT_WINDOWS_PATHS=0 && docker-compose up
