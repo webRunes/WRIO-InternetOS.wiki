@@ -17,7 +17,26 @@ NOTE: make sure your username under windows have no unicode characters, also if 
 Development framework setup instructions:
 Clone WRIO-local-dev repository into the working directory of your user (to ensure boot2docker access to files)
 ```
-git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
+git clone https://github.com/webRunes/WRIO-local-dev.git
+cd WRIO-local-dev
+
+rmdir Core-WRIO-App/
+rmdir Login-WRIO-App/
+rmdir Plus-WRIO-App/
+rmdir Default-WRIO-Theme/
+rmdir Storage-WRIO-App/
+rmdir Titter-WRIO-App/
+rmdir WRIO-InternetOS/
+rmdir webGold-WRIO-App/
+# replace webRunes with your github fork name, if you intended to work on this project
+git clone https://github.com/webRunes/Core-WRIO-App
+git clone https://github.com/webRunes/Login-WRIO-App
+git clone https://github.com/webRunes/Plus-WRIO-App
+git clone https://github.com/webRunes/Default-WRIO-Theme
+git clone https://github.com/webRunes/Storage-WRIO-App
+git clone https://github.com/webRunes/Titter-WRIO-App
+git clone https://github.com/webRunes/WRIO-InternetOS
+git clone https://github.com/webRunes/webGold-WRIO-App
 ```
 The remaining submodules with WRIO application will be cloned as well. Later you’ll be able to change git remote in these repositories to your forks of WRIO applications to introduce changes into the code.
 
