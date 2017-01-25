@@ -90,7 +90,8 @@ or for windows (docker-toolbox)
 ```
 export COMPOSE_CONVERT_WINDOWS_PATHS=0 && docker-compose up
 ```
-for windows see https://forums.docker.com/t/docker-compose-volume-mounts-dont-work-with-docker-toolbox-running-on-windows/26211/2
+for windows see https://forums.docker.com/t/docker-compose-volume-mounts-dont-work-with-docker-toolbox-running-on-windows/26211/2 
+Example: https://gist.github.com/michbil/32a40fa21892d90a848f1c6a6af2e9dc
 
 All services specified in docker-compose.yml file will be started; log files of all services will be available from the terminal screen. Later, in order to speed-up the process, services not required at the moment may be disabled through docker-compose.yml by commenting out the corresponding strings.
 
