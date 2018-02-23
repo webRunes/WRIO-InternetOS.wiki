@@ -105,7 +105,7 @@ In order to do without launching all of the containers,  but run a console withi
 ```
 docker-compose run webgold /bin/bash
 ```
-The command will rung webgold container with bash shell, which is convenient for the debugging and functional check of the container.
+The command will run webgold container with bash shell, which is convenient for the debugging and functional check of the container.
 
 To run one application without all the other, e.g. apache
 ```
