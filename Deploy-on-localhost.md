@@ -15,14 +15,14 @@ Then from WRIO-local-dev run:
 ```
 cd WRIO-InternetOS
 npm install 
-webpack-dev-server
+npm run devserver
 ```
 
-Next time you can start development just by starting ```webpack-dev-server```
+Next time you can start development just by starting ```npm run devserver```
 
 The command starts the webpack development server where static files are hosted, and that dynamically compiles modified applications. Webpack speeds up the development process through recompiling changed project files only, and automatic reload of the page after the recompilation.
 
-[http://localhost:3000/](http://localhost:3000/)
+[http://localhost:3033/](http://localhost:3033/)
 
 
 
