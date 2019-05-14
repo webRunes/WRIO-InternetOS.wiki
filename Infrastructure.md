@@ -18,7 +18,7 @@ Content of repositories specified below is copied to volume S3 during the deploy
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Core-WRIO-App/** [https://github.com/webRunes/Core-WRIO-App](https://github.com/webRunes/Core-WRIO-App)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Login-WRIO-App/** [https://github.com/webRunes/Login-WRIO-App](https://github.com/webRunes/Login-WRIO-App)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Storage-WRIO-App** [https://github.com/webRunes/Storage-WRIO-App](https://github.com/webRunes/Storage-WRIO-App)  
-&nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Titter-WRIO-App** [https://github.com/webRunes/Titter-WRIO-App](https://github.com/webRunes/Tittere-WRIO-App)  
+&nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Pinger-WRIO-App** [https://github.com/webRunes/Pinger-WRIO-App](https://github.com/webRunes/Pinger-WRIO-App)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/Plus-WRIO-App** [https://github.com/webRunes/Plus-WRIO-App](https://github.com/webRunes/Plus-WRIO-App)  
 &nbsp;&nbsp;&nbsp;&nbsp;**wrioos.com/webGold-WRIO-App/** [https://github.com/webRunes/webGold-WRIO-App](https://github.com/webRunes/webGold-WRIO-App)  
 
