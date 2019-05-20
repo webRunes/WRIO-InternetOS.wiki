@@ -25,7 +25,7 @@ rmdir Login-WRIO-App/
 rmdir Plus-WRIO-App/
 rmdir Default-WRIO-Theme/
 rmdir Storage-WRIO-App/
-rmdir Titter-WRIO-App/
+rmdir Pinger-WRIO-App/
 rmdir WRIO-InternetOS/
 rmdir webGold-WRIO-App/
 # replace webRunes with your github fork name, if you intended to work on this project
@@ -34,7 +34,7 @@ git clone https://github.com/webRunes/Login-WRIO-App
 git clone https://github.com/webRunes/Plus-WRIO-App
 git clone https://github.com/webRunes/Default-WRIO-Theme
 git clone https://github.com/webRunes/Storage-WRIO-App
-git clone https://github.com/webRunes/Titter-WRIO-App
+git clone https://github.com/webRunes/Pinger-WRIO-App
 git clone https://github.com/webRunes/WRIO-InternetOS
 git clone https://github.com/webRunes/webGold-WRIO-App
 ```
@@ -58,7 +58,7 @@ Next we'll create DNS entries on our local machine. Find your docker IP and use 
 192.168.59.103 core.wrioos.local
 192.168.59.103 dev.wrioos.local
 192.168.59.103 webgold.wrioos.local
-192.168.59.103 titter.wrioos.local
+192.168.59.103 pinger.wrioos.local
 192.168.59.103 login.wrioos.local
 192.168.59.103 chess.wrioos.local
 192.168.59.103 storage.wrioos.local
@@ -68,7 +68,7 @@ Wrioos.local is our test domain for local tests.
 In every folder listed below copy config.json; pay attention that for local development the workdomain field in the configuration file shall be "workdomain": ".wrioos.local"
 
 ```
-Titter-WRIO-App
+Pinger-WRIO-App
 Login-WRIO-App
 webGold-WRIO-App
 Storage-WRIO-App
