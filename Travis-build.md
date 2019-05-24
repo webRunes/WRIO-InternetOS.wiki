@@ -1,34 +1,34 @@
-Запуская
+Launch
 ```
 npm install
 ```
-Скачиваются все необходимые зависимости в ./node_modules:
-* пакеты из npm
-* пакеты webRunes/Login-WRIO-App, webRunes/Titter-WRIO-App, webRunes/Plus-WRIO-App (для этого должны быть  настроены packages.json в репозиториях)
-_Для использования актуальной версси в dependencies, верии пакетов должны обновляться_
+to download all dependencies in ./node_modules:
+* npm packets
+* packets of webRunes/Login-WRIO-App, webRunes/Pinger-WRIO-App, webRunes/Plus-WRIO-App (for this, packages.json in the repositories must be configured)
+_To use the current version in dependencies, package versions must be kept updated_
 
-Запуская
+Launch
 ```
 npm start
 ```
-Будет выполнена сборка файла(бандла): WRIO.js
-Достаточно подключить только WRIO.js в html страницу.
-При сборке используются следующии трансформации:
+to run bundle: WRIO.js
+It is enough to connect only WRIO.js to the html page.
+At assembly the following transformations are used:
 * envify --NODE_ENV production
 * reactify
 * uglifyify
 
-После сборки бандла запускается удаленние не нужных модулей
+After assembling the bundle, the removal of unnecessary modules starts.
 ```
 gulp clear
 ```
 
-## Версионность
-_Для использования актуальной версси в dependencies, верии пакетов должны обновляться_
+## Versions
+_To use the current version in dependencies, package versions must be kept updated_
 
-Обновление версии пакета происходит при выполнении всех условий:
-* Код возврата npm start равен 0
-* Автор последнего коммита "Alexey Anshakov" (мерджи обновляют версию, а PR нет)
+Updating the package version occurs when all conditions are met:
+* The code "npm start" equal to 0
+* The author of the last commit is "Alexey Anshakov" (merge is update the version, but not a Pull Request)
 
-Обновление происходит командой:
+Updating is done by the command:
 ```npm version patch```[doc](https://docs.npmjs.com/cli/version)
