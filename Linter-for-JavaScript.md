@@ -1,13 +1,13 @@
-Статический анализатор ESLint легко настраивается через конфиг файлы .eslintrc.
+Static analyzer ESLint is easy to configure via config files .eslintrc.
 
-ESLint поддерживает JSX что удобно для разработки на React.
+ESLint supports JSX and convenient for React development.
 
-Проверка кода должна происходить для каждого Pull Request при сборке на Travis-CI.
-Индикатором проверки будет статус сборки на Travis-CI.
+Code verification should occur for each Pull Request when building on Travis-CI.
+The check indicator is a status on Travis-CI.
 
-По умолчанию правила для React берутся из eslint-plugin-react.
+By default, the rules for React are taken from eslint-plugin-react.
 
-Для работы ESLint с React необходимы следующии зависимости:
+The following dependencies are required for ESLint to work with React:
 * [eslint](https://github.com/eslint/eslint)
 * [eslint-plugin-react](https://github.com/yannickcr/eslint-plugin-react)
 * [esprima-fb](https://github.com/facebook/esprima/tree/fb-harmony)
