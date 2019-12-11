@@ -1,0 +1,93 @@
+apache:
+  build: ./nginx/
+  ports:
+   - "80:80"
+  links:
+   - titter
+   - login
+   - storage
+   - webgold
+   - dev
+   - core
+
+mongo:
+  image: mongo:latest
+  ports:
+  - "27017:27017"
+
+dev:
+  build: .
+  ports:
+  - "3000:3000"
+  volumes:
+   - /wrio:/srv/www/
+  extra_hosts:
+     - "titter.wrioos.local:192.168.99.100"
+     - "login.wrioos.local:192.168.99.100"
+
+login:
+  build: ./Login-WRIO-App/
+  ports:
+   - "5000:5000"
+  volumes:
+   - /wrio/Login-WRIO-App/:/srv/www/
+  extra_hosts:
+   - "titter.wrioos.local:192.168.99.100"
+   - "storage.wrioos.local:192.168.99.100"
+   - "webgold.wrioos.local:192.168.99.100"
+
+
+titter:
+  build: ./Titter-WRIO-App/
+  ports:
+   - "5001:5001"
+  volumes:
+   - /wrio/Titter-WRIO-App/:/srv/www/
+  extra_hosts:
+    - "titter.wrioos.local:192.168.99.100"
+    - "login.wrioos.local:192.168.99.100"
+    - "webgold.wrioos.local:192.168.99.100"
+
+storage:
+  build: ./Storage-WRIO-App/
+  ports:
+   - "5002:5002"
+  volumes:
+   - /wrio/Storage-WRIO-App/:/srv/www/
+   - ./hub/:/hub
+  extra_hosts:
+    - "titter.wrioos.local:192.168.99.100"
+    - "login.wrioos.local:192.168.99.100"
+
+webgold:
+  build: ./webGold-WRIO-App/
+  links:
+   - mongo
+   - testrpc
+  ports:
+   - "5003:5003"
+  volumes:
+   - /wrio/webGold-WRIO-App/:/srv/www/
+
+#chess:
+#  build: ./Chess-WRIO-Game/
+#  ports:
+#   - "5005:5005"
+#  volumes:
+#   - ./Chess-WRIO-Game/:/srv/www/
+#  links:
+#    - titter
+
+core:
+  build: ./Core-WRIO-App/
+  ports:
+   - "5004:5004"
+  volumes:
+   - /wrio/Core-WRIO-App/:/srv/www/
+
+testrpc:
+  build: ./webGold-WRIO-App
+  ports:
+  - "8545:8545"
+#  command: bash -c "testrpc -b 5 --secure -g 60000"
+  command: bash -c "testrpc --debug -b 0.5 --secure --unlock 0x64b1ca6c22567bdbae74cab3a694d48c7a6b4789 --account=\"0x4749870d2632ff65dccdd61073e69a2e9f32c757e10efbf584cfe93c1d139f1c,1000000000\" --account=\"0x51389cd120c059bbfd003e325550eace06c1515cbc6c8c7f8735728a54edfdc4,0\" --account=\"0x1fb9710adb5b43df3f378e4007fdbdadd54f76dc162a1b59d368c7d66b926685,0\""
