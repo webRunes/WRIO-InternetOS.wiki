@@ -91,11 +91,11 @@ or for windows (docker-toolbox). Make sure you're in WRIO-local-dev directory (C
 export COMPOSE_CONVERT_WINDOWS_PATHS=0 && docker-compose up
 ```
 for windows see https://forums.docker.com/t/docker-compose-volume-mounts-dont-work-with-docker-toolbox-running-on-windows/26211/2 
-Example: https://gist.github.com/michbil/32a40fa21892d90a848f1c6a6af2e9dc
+Example: https://gist.github.com/michbil/32a40fa21892d90a848f1c6a6af2e9dc or a copy is here https://github.com/webRunes/WRIO-InternetOS/wiki/docker-compose.yml
 
-All services specified in docker-compose.yml file will be started; log files of all services will be available from the terminal screen. Later, in order to speed-up the process, services not required at the moment may be disabled through docker-compose.yml by commenting out the corresponding strings.
+All services specified in docker-compose.yml file will be started; log files of all services will be available from the terminal screen. Later, in order to speed up the process, services not required at the moment may be disabled through docker-compose.yml by commenting out the corresponding strings.
 
-When starting applications through docker-compose, folders inside WRIO-local-dev are mounted in docker images, so that when js files are changed, the re-build of the project will not be required. Besides, docker images track changes in files and try to reload backend if files within the project are changed.
+When starting applications through docker-compose, folders inside WRIO-local-dev are mounted in docker images so that when js files are changed, the re-build of the project will not be required. Besides, docker images track changes in files and try to reload backend if files within the project are changed.
 
 Service operation can be checked at [http://wrioos.local](http://wrioos.local)
 
