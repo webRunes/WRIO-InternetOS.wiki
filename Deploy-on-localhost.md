@@ -25,7 +25,7 @@ The command starts the webpack development server where static files are hosted,
 
 [http://localhost:3033/](http://localhost:3033/)
 
-Note: in case of issues with sha3 you might need to setup
+Note: in case of issues with sha3 you might need to install
 ```
 npm install --global windows-build-tools
 ```
