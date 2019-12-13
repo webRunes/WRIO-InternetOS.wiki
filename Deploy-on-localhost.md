@@ -5,6 +5,7 @@ git clone --recursive https://github.com/webRunes/WRIO-local-dev.git
 cd WRIO-local-dev
 ```
 You have to delete all catalogs and fork them again, git clone in WRIO-local-dev.
+Read https://github.com/webRunes/WRIO-local-dev/blob/master/readme.md for details.
 
 Then you have to run in all catalogs next code: 
 ```
