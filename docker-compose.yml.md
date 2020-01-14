@@ -3,7 +3,7 @@ apache:
   ports:
    - "80:80"
   links:
-   - titter
+   - pinger
    - login
    - storage
    - webgold
@@ -32,19 +32,19 @@ login:
   volumes:
    - /wrio/Login-WRIO-App/:/srv/www/
   extra_hosts:
-   - "titter.wrioos.local:192.168.99.100"
+   - "pinger.wrioos.local:192.168.99.100"
    - "storage.wrioos.local:192.168.99.100"
    - "webgold.wrioos.local:192.168.99.100"
 
 
-titter:
-  build: ./Titter-WRIO-App/
+pinger:
+  build: ./Pinger-WRIO-App/
   ports:
    - "5001:5001"
   volumes:
-   - /wrio/Titter-WRIO-App/:/srv/www/
+   - /wrio/Pinger-WRIO-App/:/srv/www/
   extra_hosts:
-    - "titter.wrioos.local:192.168.99.100"
+    - "pinger.wrioos.local:192.168.99.100"
     - "login.wrioos.local:192.168.99.100"
     - "webgold.wrioos.local:192.168.99.100"
 
@@ -56,7 +56,7 @@ storage:
    - /wrio/Storage-WRIO-App/:/srv/www/
    - ./hub/:/hub
   extra_hosts:
-    - "titter.wrioos.local:192.168.99.100"
+    - "pinger.wrioos.local:192.168.99.100"
     - "login.wrioos.local:192.168.99.100"
 
 webgold:
