@@ -69,14 +69,14 @@ webgold:
   volumes:
    - /wrio/webGold-WRIO-App/:/srv/www/
 
-#chess:
-#  build: ./Chess-WRIO-Game/
-#  ports:
-#   - "5005:5005"
-#  volumes:
-#   - ./Chess-WRIO-Game/:/srv/www/
-#  links:
-#    - pinger
+chess:
+  build: ./Chess-WRIO-Game/
+  ports:
+   - "5005:5005"
+  volumes:
+   - ./Chess-WRIO-Game/:/srv/www/
+  links:
+    - pinger
 
 core:
   build: ./Core-WRIO-App/
