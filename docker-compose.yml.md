@@ -22,7 +22,7 @@ dev:
   volumes:
    - /wrio:/srv/www/
   extra_hosts:
-     - "titter.wrioos.local:192.168.99.100"
+     - "pinger.wrioos.local:192.168.99.100"
      - "login.wrioos.local:192.168.99.100"
 
 login:
@@ -76,7 +76,7 @@ webgold:
 #  volumes:
 #   - ./Chess-WRIO-Game/:/srv/www/
 #  links:
-#    - titter
+#    - pinger
 
 core:
   build: ./Core-WRIO-App/
