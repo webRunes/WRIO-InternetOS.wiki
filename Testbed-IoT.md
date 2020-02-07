@@ -7,6 +7,7 @@ The IoT Testbed consists of the following elements:
 To Make WRIO-InternetOS working with back-end services there are several steps needs to follow 
 
 - Deploy https://github.com/webRunes/Testbed-GatewayServer on site
+- Add Reference of Gateway Server in Config.js of WRIO-InternetOS project, So it can consume Gateway`s Api
 - To Deploy Gateway and Sensor release start jFed Experiment using Package (https://github.com/webRunes/jFed-Experimenter-Toolkit) on Zolertia based sensor
 
 That`s it.
