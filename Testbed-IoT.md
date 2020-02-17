@@ -1,7 +1,7 @@
 The IoT Testbed consists of the following elements:
 - WRIO-InternetOS as a rendering engine (https://github.com/webRunes/WRIO-InternetOS)
 - Gateways Server for Testbed to manage and perform tasks on Sensors (https://github.com/webRunes/Testbed-GatewayServer)
-- Gateway of Sensor to communicate with Gateways Server in Cloud (https://github.com/webRunes/Testbed-GatewayServer)
+- Gateway of Sensor to communicate with Gateways Server in Cloud (https://github.com/webRunes/Testbed-Gateway)
 - Sensor like Zolertia App (https://github.com/webRunes/Testbed-Sensors)
 
 To Make WRIO-InternetOS working with back-end services there are several steps needs to follow 
