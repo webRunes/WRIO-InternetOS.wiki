@@ -64,3 +64,16 @@ Steps to deploy imec release are as follows
 # How to test it: 
  
 Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this page we can see sensors values and control them.
+
+steps:
+
+*  get your certificate from https://authority.ilabt.iminds.be/getcert.php
+*  install it your system
+*  reserve a node from URL https://boss.wilab1.ilabt.iminds.be/inventory/?viewMode=inventory#
+*  note down the node id of the reserved node
+*  download jfed experimental toolkit from WRIO git
+*  extract "jfed experimental toolkit" and insert reserved node-id into iot.rspec from it
+*  to start an experiment goto Jfed Experimental tools and click on "Open Espec"
+*   click on "local dir" and browse to extracted "jfed experimental toolkit", Click on Start Espec
+*   mention experiment name, select a project and mention duration of experiment and start experiment
+*   Wait for experiment to be started successfully
