@@ -54,7 +54,7 @@ To Release it use this command
  
 ## How to compile and deploy Gateway & Mote 
 Steps to deploy imec release are as follows
-* Reserve Node from  https://boss.wilab1.ilabt.iminds.be/inventory/?viewMode=inventory# or Use jFed for this,
+* Reserve Node from  `https://boss.wilab1.ilabt.iminds.be/inventory/?viewMode=inventory#` or Use jFed for this,
 * Download the latest jFed-expermental-toolkit from git and extract it to a folder
 * Goto iot.rspec of extracted folder and insert node id in it
 * Select this folder from jFed`s Espec tool button
