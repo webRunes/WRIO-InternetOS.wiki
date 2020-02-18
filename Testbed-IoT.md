@@ -65,7 +65,7 @@ Steps to deploy imec release are as follows
  
 Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this page we can see sensors values and control them.
 
-steps:
+# steps to start Experiment:
 
 *  get your certificate from https://authority.ilabt.iminds.be/getcert.php
 *  install it your system
