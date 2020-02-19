@@ -60,11 +60,6 @@ Steps to deploy imec release are as follows
 * Select this folder from jFed`s Espec tool button
 * Start the experiment with this Espec
  
- 
-# How to test it: 
- 
-Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this page we can see sensors values and control them.
-
 # Steps to start Experiment:
 
 * Get your certificate from https://authority.ilabt.iminds.be/getcert.php
@@ -85,3 +80,8 @@ Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this 
      * Click on "local dir" and browse to extracted "jfed experimental toolkit", Click on Start Espec 
      * Mention experiment name, select a project and mention duration of experiment and start experiment
      * Wait for experiment to be started successfully
+
+ 
+# How to test it: 
+ 
+Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this page we can see sensors values and control them.
