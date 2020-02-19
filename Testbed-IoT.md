@@ -68,15 +68,15 @@ Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this 
 # Steps to start Experiment:
 
 * get your certificate from https://authority.ilabt.iminds.be/getcert.php
-* Open https://authority.ilabt.iminds.be/getcert.php in a browser and enter your credentials
-* Click on "Download PKCS12 certificate"
+1. * Open https://authority.ilabt.iminds.be/getcert.php in a browser and enter your credentials
+1. * Click on "Download PKCS12 certificate"
 * install it your system
-* Double click on downloaded certificate
-* Select your store location
-* click next if certificate is already been selected in File Name
-* Enter your password which has been given to you for this certificate and click next
-* Select Automatically select the certificatestore based on the type of certificate and hit next button
-* Finish it
+1. * Double click on downloaded certificate
+1. * Select your store location
+1. * click next if certificate is already been selected in File Name
+1. * Enter your password which has been given to you for this certificate and click next
+1. * Select Automatically select the certificatestore based on the type of certificate and hit next button
+1. * Finish it
 *  reserve a node from URL https://boss.wilab1.ilabt.iminds.be/inventory/?viewMode=inventory#
 *  note down the node id of the reserved node
 *  download jfed experimental toolkit from WRIO git
