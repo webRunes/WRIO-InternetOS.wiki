@@ -73,7 +73,7 @@ Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this 
 * Install it your system
      * Double click on downloaded certificate
      * Select your store location
-     * click next if certificate is already been selected in File Name
+     * Click next if certificate is already been selected in File Name
      * Enter your password which has been given to you for this certificate and click next
      * Select Automatically select the certificatestore based on the type of certificate and hit next button
      * Finish it
