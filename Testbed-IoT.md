@@ -68,8 +68,8 @@ Live data would be displayed on https://imec.wr.io/43981/22131/#feed, from this 
 # Steps to start Experiment:
 
 * get your certificate from https://authority.ilabt.iminds.be/getcert.php
- * Open https://authority.ilabt.iminds.be/getcert.php in a browser and enter your credentials
- * Click on "Download PKCS12 certificate"
+     * Open https://authority.ilabt.iminds.be/getcert.php in a browser and enter your credentials
+     * Click on "Download PKCS12 certificate"
 * install it your system
  * Double click on downloaded certificate
  * Select your store location
