@@ -63,7 +63,7 @@ Steps to deploy imec release are as follows
 # Steps to start Experiment:
 
 * Get your certificate from https://authority.ilabt.iminds.be/getcert.php
-     * Open https://authority.ilabt.iminds.be/getcert.php in a browser and enter your credentials
+     * Open downloaded certificate and enter your credentials
      * Click on "Download PKCS12 certificate"
 * Install it your system
      * Double click on downloaded certificate
