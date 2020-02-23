@@ -68,8 +68,9 @@ Steps to deploy imec release are as follows
      * Select your store location
      * Click next if the certificate is already been selected in File Name
      * Enter your password which has been given to you for this certificate and click next
-     * Select Automatically select the certificatestore based on the type of certificate and hit next button
+     * Select Automatically select the certificate store based on the type of certificate and hit next button
      * Finish it
+*  Import the certification into your browser. Use https://www.google.be/search?q=import+pkcs12+into+chrome&oq=import+pkcs12+into+chrome for help
 *  Reserve a node from URL https://boss.wilab1.ilabt.iminds.be/inventory/?viewMode=inventory#
 *  Note down the node id of the reserved node
 *  Download jfed experimental toolkit from WRIO git
