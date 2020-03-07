@@ -13,7 +13,6 @@ To make WRIO-InternetOS working with the back-end services, there are several st
 That`s it.
 
 # Requirement: 
- 
 * An account on ilabt https://doc.ilabt.imec.be/ilabt/wilab/getting_started.html
 * Install jFed and properly working on Linux platform 
 * Install the latest version of Node 
@@ -21,7 +20,7 @@ That`s it.
 * Install Heroku CLI
 * Install Docker on your local machine
 
-# How System works:
+# How the System works:
 There are 3 major components of the system 
 * WRIO-InternetOS (Front-end) 
 * Gateway Server (Gateway Service) 
