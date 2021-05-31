@@ -11,7 +11,7 @@ Soil module consists of the following main components.
 
 ## 1.Ttgo Lora 32 
 
-        
+![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/ttgo-esp32.png)   ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/ttgo-esp32-front.png)     
 
 Specifications:
 Ttgo lora 32 is a SX1276 chip based on ESP32 WIFI increased OLED, namely LoRa remote modem, 868-915MHz frequency, high sensitivity is over-148dBm, + 20dBm output power, high reliability, long transmission distance.
@@ -19,12 +19,13 @@ the onboard 32MB Flash wi-fi antenna, 0.96 inch blue oled display, lithium batte
 Operating voltage: 3.3V to 7V
 Operating temperature range: -40 ° C to + 90 ° C
  
-
+![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/ttgo-esp32-cpmponents.png)
 
 
 ## 2.DHT11 module
 
- 
+![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/dht11.png)
+
 Specifications:
 •	Operating Voltage: 3.5V to 5.5V
 •	Operating current: 0.3mA (measuring) 60uA (standby)
@@ -35,7 +36,7 @@ Specifications:
 •	Accuracy: ±1°C and ±1%
 ## 3.Capactive soil moisture sensor
 
- 
+ ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/Soil.png)
 
 •	GND = Ground, must be common with the MCU
 •	VCC = 3.3V – 5.5VDC.  May be powered from a digital output pin on a MCU
@@ -48,12 +49,12 @@ Specifications
 This soil moisture sensor module uses capacitance rather than resistance to determine the water content of soil.  The main down-side to the common fork type resistance sensor is that the probes inserted into the soil must be conductive bare metal and the small electrical current that flows between them results in corrosion of the probes through electrolysis over time.
 Use the capacitive soil module as show in the figure below.
 
- 
+ ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/Soil-depth.png)
 
 
 ## 4.Panasonic Lithium cell
 
- 
+ ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/cells.png)
 
 Battery Specifications:
 •	Capacity (Ah): 3.4 Ah ( 3400mAh)
@@ -69,54 +70,10 @@ Battery Specifications:
 •	Made in Japan
 •	Made by Panasonic 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Circuit Connection
 
  
-
+![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/Connections.png)
 
 
  
@@ -126,7 +83,7 @@ Battery Specifications:
   
 
 
-
+![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/Desgin-black.png)    ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/Desgin.png)
 
 
 
