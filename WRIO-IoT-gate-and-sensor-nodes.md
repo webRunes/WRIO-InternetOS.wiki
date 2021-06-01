@@ -109,5 +109,6 @@ Ttgo oled (blue graphics lcd) can be turned off when sending values to gate way 
 Ttgo can be put in sleep mode when not taking any values from two sensors since it will increase the battery time.
 Two Lithium cells (18650) are placed on the back of the soil module. Cells are placed 18650 battery holders purchased from amazon.
 
+We have tested these soil sensor modules within range of 50 meters, they are working fine, and these Lithium cells our soil module last longer then 3 days
 Caution:
 Always observe the polarity of the Lithium cells when placing them in theirs 18650 battery holders otherwise it will damage the soil module.
