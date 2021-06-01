@@ -1,7 +1,7 @@
 # Soil Module
 
-Soil module is a module to test the humidity, temperature and moisture of soil field remotely.
-Soil module consists of the following main components.
+A soil module is a module to test the temperature and moisture of the soil field remotely.
+The soil module consists of the following main components.
 
 1.	Ttgo Lora 32
 2.	DHT11 module
@@ -14,7 +14,7 @@ Soil module consists of the following main components.
 ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/ttgo-esp32.png)   ![](https://github.com/webRunes/WRIO-InternetOS/blob/master/hub/img/ttgo-esp32-front.png)     
 
 Specifications:
-Ttgo lora 32 is a SX1276 chip based on ESP32 WIFI increased OLED, namely LoRa remote modem, 868-915MHz frequency, high sensitivity is over-148dBm, + 20dBm output power, high reliability, long transmission distance.
+Ttgo Lora 32 is a SX1276 chip based on ESP32 WIFI increased OLED, namely LoRa remote modem, 868-915MHz frequency, high sensitivity is over-148dBm, + 20dBm output power, high reliability, long transmission distance.
 the onboard 32MB Flash wi-fi antenna, 0.96 inch blue oled display, lithium battery charging circuit, CP2102 interface and USB serial chip, the perfect support for Arduino development environment, can be used for program checking and product development is very easy and fast.
 Operating voltage: 3.3V to 7V
 Operating temperature range: -40 ° C to + 90 ° C
